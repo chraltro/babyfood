@@ -1,0 +1,1679 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-10",
+  "countries": {
+    "NO": {
+      "id": "NO",
+      "name": "Norway",
+      "name_native": "Norge",
+      "authority": "Helsedirektoratet",
+      "authority_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering"
+    },
+    "DK": {
+      "id": "DK",
+      "name": "Denmark",
+      "name_native": "Danmark",
+      "authority": "Sundhedsstyrelsen / Fødevarestyrelsen",
+      "authority_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad"
+    },
+    "UK": {
+      "id": "UK",
+      "name": "United Kingdom",
+      "name_native": "United Kingdom",
+      "authority": "NHS",
+      "authority_url": "https://www.nhs.uk/start-for-life/baby/weaning/"
+    },
+    "US": {
+      "id": "US",
+      "name": "United States",
+      "name_native": "United States",
+      "authority": "AAP / CDC",
+      "authority_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html"
+    }
+  },
+  "foods": [
+    {
+      "id": "cows_milk_drink",
+      "name_en": "Cow's milk (as drink)",
+      "category": "dairy",
+      "subcategory": "milk",
+      "common_aliases": [
+        "kumelk",
+        "komælk",
+        "whole milk",
+        "full-fat milk"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Komælk har for højt proteinindhold og lavt jernindhold. Kan bidrage til overvægt senere.",
+            "source_url": "https://www.sst.dk/da/nyheder/2015/Nye-raad-om-mad-til-spaedboern",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Fra 12 måneder kan komælk bruges som drikkemælk",
+            "source_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Kumelk inneholder lite jern og er ikke egnet som drikkemelk før 12 måneder. Bruk morsmelkerstatning.",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Lettmelk eller skummet melk anbefales",
+            "safety_warning": null,
+            "rationale": "Fra 12 måneder kan kumelk brukes som drikkemelk",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/mat-og-maltider-i-barnehagen",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Does not have the right balance of nutrients for babies under 12 months",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Whole (full-fat) milk recommended until age 2",
+            "safety_warning": null,
+            "rationale": "From 12 months, whole cow's milk can be a main drink",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/over-12-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Cow's milk doesn't provide proper nutrients for babies under 1 year",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": 24,
+            "recommendation": "allowed",
+            "max_quantity_value": 24.0,
+            "max_quantity_unit": "oz",
+            "max_quantity_frequency": "per_day",
+            "preparation_notes": "Whole milk recommended until age 2",
+            "safety_warning": null,
+            "rationale": "At 12 months, plain pasteurized whole milk may be introduced. 2-3 cups (16-24 oz) per day recommended.",
+            "source_url": "https://downloads.aap.org/AAP/PDF/HealthyBeverageQuickReferenceGuideDownload.pdf",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "cows_milk_cooking",
+      "name_en": "Cow's milk (in cooking)",
+      "category": "dairy",
+      "subcategory": "milk",
+      "common_aliases": [
+        "kumelk i matlaging",
+        "komælk i madlavning"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 10,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Mindre mengder kumelk kan brukes i matlaging fra ca 10 måneder",
+            "source_url": "https://www.melk.no/Kosthold-og-helse/Gravide-og-ammende/Kosthold-for-barn-0-3-aar/Naar-kan-barn-begynne-aa-drikke-melk",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Can be used in cooking or mixed with food from 6 months",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Can be used in cooking from around 6 months",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "yogurt",
+      "name_en": "Yogurt",
+      "category": "dairy",
+      "subcategory": "fermented",
+      "common_aliases": [
+        "yoghurt",
+        "syrnet melk"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 10,
+            "max_age_months": 12,
+            "recommendation": "allowed_limited",
+            "max_quantity_value": 0.5,
+            "max_quantity_unit": "dl",
+            "max_quantity_frequency": "per_day",
+            "preparation_notes": "Små smaksprøver, velg typer uten eller med lite tilsatt sukker",
+            "safety_warning": null,
+            "rationale": "Fra 10 måneder kan barnet få smaksprøver på yoghurt",
+            "source_url": "https://www.melk.no/Kosthold-og-helse/Gravide-og-ammende/Kosthold-for-barn-0-3-aar/Naar-kan-barn-begynne-aa-drikke-melk",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Velg typer uten eller med lite tilsatt sukker",
+            "safety_warning": null,
+            "rationale": null,
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Full-fat, plain or unsweetened",
+            "safety_warning": null,
+            "rationale": "Pasteurised full-fat yoghurt can be given from around 6 months",
+            "source_url": "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Plain, whole milk yogurt",
+            "safety_warning": null,
+            "rationale": "Yogurt can be introduced as part of weaning from around 6 months",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "cheese",
+      "name_en": "Cheese",
+      "category": "dairy",
+      "subcategory": "cheese",
+      "common_aliases": [
+        "ost"
+      ],
+      "guidelines": {}
+    },
+    {
+      "id": "honey",
+      "name_en": "Honey",
+      "category": "sweeteners",
+      "subcategory": null,
+      "common_aliases": [
+        "honning"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Risiko for spædbarnsbotulisme",
+            "rationale": "Kan indeholde sporer der kan udvikles til botulismebakterier",
+            "source_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Sikkert efter 12 måneder",
+            "source_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Risiko for spedbarnsbotulisme",
+            "rationale": "Honning kan inneholde sporer som utvikles til botulismebakterier i barnets tarm",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Trygt etter 12 måneder",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Risk of infant botulism",
+            "rationale": "Contains bacteria that can lead to infant botulism",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Safe after 12 months",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Risk of infant botulism",
+            "rationale": "Can cause infant botulism in the first year",
+            "source_url": "https://www.stanfordchildrens.org/en/topic/default?id=feeding-guide-for-the-first-year-90-P02209",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Safe after 1 year",
+            "source_url": "https://www.stanfordchildrens.org/en/topic/default?id=feeding-guide-for-the-first-year-90-P02209",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fruit_juice",
+      "name_en": "Fruit juice",
+      "category": "drinks",
+      "subcategory": "juice",
+      "common_aliases": [
+        "juice",
+        "frugtjuice",
+        "fruktjuice",
+        "saft"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Juice indeholder sukker og kan forårsage karies. Vand er den bedste tørstedrik.",
+            "source_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Juice anbefales ikke til spedbarn. Kan føre til tannråte og overvekt.",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/mat-og-maltider-i-barnehagen",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "High in sugar, can cause tooth decay. Best to avoid before 12 months.",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed_limited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Dilute 1 part juice to 10 parts water, offer with meals in open cup",
+            "safety_warning": null,
+            "rationale": "If offered, must be diluted and given with meals to reduce tooth decay risk",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "AAP recommends no juice before 12 months unless clinically indicated",
+            "source_url": "https://downloads.aap.org/AAP/PDF/HealthyBeverageQuickReferenceGuideDownload.pdf",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": 36,
+            "recommendation": "allowed_limited",
+            "max_quantity_value": 4.0,
+            "max_quantity_unit": "oz",
+            "max_quantity_frequency": "per_day",
+            "preparation_notes": "100% pasteurized fruit juice only, no added sugar",
+            "safety_warning": null,
+            "rationale": "If given, limit to 4oz per day for 1-3 year olds",
+            "source_url": "https://downloads.aap.org/AAP/PDF/HealthyBeverageQuickReferenceGuideDownload.pdf",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "name_en": "Water",
+      "category": "drinks",
+      "subcategory": "water",
+      "common_aliases": [
+        "vann",
+        "vand"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Vann kan gis som tørstedrikk når barnet har begynt med fast føde",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Tap water does not need to be boiled after 6 months",
+            "safety_warning": null,
+            "rationale": "Water can be offered from 6 months. Best drink alongside breast/formula milk.",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Water can be introduced when solids are started, around 6 months",
+            "source_url": "https://www.aap.org/en-us/advocacy-and-policy/aap-health-initiatives/HALF-Implementation-Guide/Age-Specific-Content/Pages/Infant-Food-and-Feeding.aspx",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "eggs",
+      "name_en": "Eggs",
+      "category": "proteins",
+      "subcategory": "eggs",
+      "common_aliases": [
+        "egg",
+        "æg"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Kokt egg, bør introduseres i løpet av første leveår",
+            "safety_warning": null,
+            "rationale": "Egg kan introduseres fra 6 måneder som del av allergenintroduksjon",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "British Lion marked eggs safe even if runny",
+            "safety_warning": null,
+            "rationale": "Eggs can be introduced from around 6 months",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Well-cooked",
+            "safety_warning": null,
+            "rationale": "AAP recommends introducing eggs early (4-6 months) to reduce allergy risk",
+            "source_url": "https://www.panapc.com/parent-resources/starting-solids",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fish",
+      "name_en": "Fish (general)",
+      "category": "proteins",
+      "subcategory": "seafood",
+      "common_aliases": [
+        "fisk"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Fisk er en god kilde til jern og omega-3",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Fish can be introduced from around 6 months",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "fish_high_mercury",
+      "name_en": "High-mercury fish (shark, swordfish, marlin)",
+      "category": "proteins",
+      "subcategory": "seafood",
+      "common_aliases": [
+        "hai",
+        "sverdfisk",
+        "haj",
+        "sværdfisk"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Høyt kvikksølvinnhold",
+            "rationale": "Hai, sverdfisk og lignende bør unngås pga høyt kvikksølvinnhold",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "High mercury levels",
+            "rationale": "Shark, swordfish and marlin contain high levels of mercury that can affect growing nervous system",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "whole_nuts",
+      "name_en": "Whole nuts",
+      "category": "nuts_seeds",
+      "subcategory": "nuts",
+      "common_aliases": [
+        "hele nøtter",
+        "hele nødder",
+        "nøtter"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 36,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Kvelningsfare",
+            "rationale": "Barn under 3 år bør ikke få hele nøtter pga fare for at de kan sette seg fast i luftveiene",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Should be crushed or flaked for children under 5",
+            "safety_warning": "Choking hazard",
+            "rationale": "Whole nuts can get stuck in throat and cause choking",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 48,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Choking hazard",
+            "rationale": "Whole nuts are a choking hazard for young children",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "nut_butter",
+      "name_en": "Nut butter / powder",
+      "category": "nuts_seeds",
+      "subcategory": "nuts_processed",
+      "common_aliases": [
+        "peanut butter",
+        "peanøttsmør",
+        "jordnøddesmør"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Tynn konsistens, blandet med annen mat",
+            "safety_warning": null,
+            "rationale": "Nøttesmør i tynn konsistens kan introduseres når fast føde starter",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Thinned or mixed with other foods, not thick globs",
+            "safety_warning": null,
+            "rationale": "Nut butters can be introduced from 6 months as part of allergen introduction",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Thinned with water/breastmilk or as powder mixed into foods",
+            "safety_warning": null,
+            "rationale": "AAP recommends early introduction of peanut products to reduce allergy risk",
+            "source_url": "https://www.panapc.com/parent-resources/starting-solids",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "spinach",
+      "name_en": "Spinach",
+      "category": "vegetables",
+      "subcategory": "leafy_greens",
+      "common_aliases": [
+        "spinat"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "caution",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Unngå store mengder",
+            "safety_warning": "Høyt nitratinnhold",
+            "rationale": "Spinat inneholder mye nitrat som kan være skadelig for spedbarn",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          },
+          {
+            "min_age_months": 12,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Etter 12 måneder er spinat trygt i normale mengder",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Spinach recommended as one of the first vegetables to try",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "beetroot",
+      "name_en": "Beetroot",
+      "category": "vegetables",
+      "subcategory": "root",
+      "common_aliases": [
+        "rødbete",
+        "rødbede"
+      ],
+      "guidelines": {}
+    },
+    {
+      "id": "salt",
+      "name_en": "Salt (added)",
+      "category": "other",
+      "subcategory": "seasoning",
+      "common_aliases": [
+        "salt",
+        "natrium"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 12,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Barnets nyrer er ikke ferdig utviklet og kan ikke regulere saltbalansen godt nok",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Not good for babies' kidneys. No need to add salt to food.",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Babies' kidneys cannot handle large amounts of salt",
+            "source_url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient Information Leaflets/Clinical Support Services/Dietetics/Starting your baby on solid food.pdf",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "sugar_added",
+      "name_en": "Added sugar",
+      "category": "sweeteners",
+      "subcategory": "sugar",
+      "common_aliases": [
+        "sukker",
+        "tilsatt sukker"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 24,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Det anbefales å unngå tilsatt sukker til spedbarn. Kan føre til tannråte og overvekt.",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Sugar can cause tooth decay. No need to add sugar to baby's food.",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 24,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "AHA recommends avoiding added sugar for children under 2 years",
+            "source_url": "https://www.lhl.no/matoppskrifter/kostrad-og-ernaring/barn-bor-spise-mindre-sukker-for-hjertets-skyld/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "formula",
+      "name_en": "Infant formula",
+      "category": "dairy",
+      "subcategory": "formula",
+      "common_aliases": [
+        "morsmelkerstatning",
+        "modermælkserstatning",
+        "baby formula"
+      ],
+      "guidelines": {}
+    },
+    {
+      "id": "breastmilk",
+      "name_en": "Breast milk",
+      "category": "dairy",
+      "subcategory": "breastmilk",
+      "common_aliases": [
+        "morsmelk",
+        "modermælk"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Modermælk anbefales som eneste ernæring de første 6 måneder",
+            "source_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Morsmelk er den beste maten for spedbarn. WHO anbefaler morsmelk til 2 år.",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Breast milk recommended for first 6 months exclusively, continue for as long as desired",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "AAP recommends exclusive breastfeeding for about 6 months",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "solid_food_general",
+      "name_en": "Solid foods (introduction)",
+      "category": "other",
+      "subcategory": "weaning",
+      "common_aliases": [
+        "fast føde",
+        "skemad",
+        "weaning foods"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Tidligst ved 4 måneder (17 uger) for ikke-ammede børn. Ammede børn bør vente til tæt på 6 måneder.",
+            "safety_warning": null,
+            "rationale": "Barnet skal være udviklings- og motorisk klar",
+            "source_url": "https://www.sst.dk/da/nyheder/2015/Nye-raad-om-mad-til-spaedboern",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Fast føde kan introduseres fra 4 måneder hvis barnet viser tegn på å være klar. Generelt anbefales fullamming til 6 måneder.",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Around 6 months is recommended to start weaning",
+            "source_url": "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "AAP and Dietary Guidelines recommend introducing foods around 6 months. Not before 4 months.",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "rice_drinks",
+      "name_en": "Rice drinks/milk",
+      "category": "drinks",
+      "subcategory": "plant_milk",
+      "common_aliases": [
+        "rismelk",
+        "risdrik",
+        "rice milk"
+      ],
+      "guidelines": {
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Contains arsenic",
+            "rationale": "Rice drinks can contain too much arsenic. Avoid until at least 5 years old.",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Arsenic content",
+            "rationale": "Rice milk may contain arsenic, not recommended for young children",
+            "source_url": "https://www.uhcw.nhs.uk/download/clientfiles/files/Patient Information Leaflets/Clinical Support Services/Dietetics/Starting your baby on solid food.pdf",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "grapes_whole",
+      "name_en": "Whole grapes",
+      "category": "fruits",
+      "subcategory": "berries",
+      "common_aliases": [
+        "druer",
+        "vindruer"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Skal skæres i stykker på den lange led, kerner fjernes",
+            "safety_warning": "Kvælningsfare",
+            "rationale": "Hele vindruer udgør kvælningsrisiko",
+            "source_url": "https://www.sst.dk/da/Udgivelser/2020/Mad-til-smaa-fra-maelk-til-familiens-mad",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Må skjæres i lengderetningen",
+            "safety_warning": "Kvelningsfare",
+            "rationale": "Hele druer er en kvelningsfare. Må alltid skjæres.",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "Must be cut lengthways into quarters",
+            "safety_warning": "Choking hazard",
+            "rationale": "Whole grapes are a serious choking hazard",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "peanuts",
+      "name_en": "Peanuts (allergen introduction)",
+      "category": "allergens",
+      "subcategory": "nuts",
+      "common_aliases": [
+        "peanøtter",
+        "jordnødder"
+      ],
+      "guidelines": {
+        "UK": [
+          {
+            "min_age_months": 6,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "As smooth peanut butter thinned or mixed with other foods",
+            "safety_warning": null,
+            "rationale": "Peanuts can be introduced from 6 months. Introduction before 12 months may reduce allergy risk.",
+            "source_url": "https://www.nhs.uk/start-for-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "As thinned peanut butter or peanut powder mixed into foods",
+            "safety_warning": null,
+            "rationale": "Early introduction of peanuts (4-6 months) reduces allergy risk. Consult doctor if baby has severe eczema or egg allergy.",
+            "source_url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "gluten",
+      "name_en": "Gluten-containing foods",
+      "category": "allergens",
+      "subcategory": "grains",
+      "common_aliases": [
+        "gluten",
+        "hvete",
+        "hvede",
+        "wheat"
+      ],
+      "guidelines": {
+        "DK": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": "I variation med ikke-glutenholdige produkter og i stigende mængde",
+            "safety_warning": null,
+            "rationale": "Glutenholdig kost kan gives fra barnet begynder på skemad, også før 6 måneder",
+            "source_url": "https://www.sst.dk/da/nyheder/2015/Nye-raad-om-mad-til-spaedboern",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "NO": [
+          {
+            "min_age_months": 4,
+            "max_age_months": null,
+            "recommendation": "allowed",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Ingen grunn til å utelate glutenholdig mat når barnet begynner med fast føde",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "soft_cheese",
+      "name_en": "Soft/unpasteurized cheese",
+      "category": "dairy",
+      "subcategory": "cheese",
+      "common_aliases": [
+        "bløde oste",
+        "upasteurisert ost"
+      ],
+      "guidelines": {
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "avoid",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Listeria risk",
+            "rationale": "Soft cheeses can contain listeria bacteria",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw_shellfish",
+      "name_en": "Raw shellfish",
+      "category": "proteins",
+      "subcategory": "seafood",
+      "common_aliases": [
+        "rå skalldyr",
+        "rå skaldyr"
+      ],
+      "guidelines": {
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": "Food poisoning risk",
+            "rationale": "Raw shellfish can cause food poisoning",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "caffeine",
+      "name_en": "Caffeine-containing drinks",
+      "category": "drinks",
+      "subcategory": "caffeinated",
+      "common_aliases": [
+        "kaffe",
+        "te",
+        "coffee",
+        "tea",
+        "cola"
+      ],
+      "guidelines": {
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Caffeine is not suitable for babies or young children",
+            "source_url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": 60,
+            "recommendation": "prohibited",
+            "max_quantity_value": null,
+            "max_quantity_unit": null,
+            "max_quantity_frequency": null,
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Caffeine-containing beverages should not be consumed by children under 5",
+            "source_url": "https://downloads.aap.org/AAP/PDF/HealthyBeverageQuickReferenceGuideDownload.pdf",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "porridge",
+      "name_en": "Baby porridge/cereal",
+      "category": "grains",
+      "subcategory": "cereal",
+      "common_aliases": [
+        "grøt",
+        "barnegrød",
+        "baby cereal"
+      ],
+      "guidelines": {}
+    },
+    {
+      "id": "vitamin_d",
+      "name_en": "Vitamin D supplement",
+      "category": "other",
+      "subcategory": "supplement",
+      "common_aliases": [
+        "D-vitamin",
+        "D-vitamin tilskudd"
+      ],
+      "guidelines": {
+        "NO": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": 10.0,
+            "max_quantity_unit": "mcg",
+            "max_quantity_frequency": "per_day",
+            "preparation_notes": "D-vitamindråper fra ca 1 ukes alder",
+            "safety_warning": null,
+            "rationale": "Fullammede barn har behov for tilskudd av D-vitamin",
+            "source_url": "https://www.helsedirektoratet.no/retningslinjer/spedbarnsernaering",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "UK": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": 10.0,
+            "max_quantity_unit": "mcg",
+            "max_quantity_frequency": "per_day",
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "Breastfed babies should be given 8.5-10mcg vitamin D supplement from birth",
+            "source_url": "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/",
+            "source_title": null,
+            "last_updated": null
+          }
+        ],
+        "US": [
+          {
+            "min_age_months": 0,
+            "max_age_months": null,
+            "recommendation": "recommended",
+            "max_quantity_value": 400.0,
+            "max_quantity_unit": "IU",
+            "max_quantity_frequency": "per_day",
+            "preparation_notes": null,
+            "safety_warning": null,
+            "rationale": "AAP recommends 400 IU vitamin D daily for all infants",
+            "source_url": "https://www.stanfordchildrens.org/en/topic/default?id=feeding-guide-for-the-first-year-90-P02209",
+            "source_title": null,
+            "last_updated": null
+          }
+        ]
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "dairy",
+      "name_en": "Dairy & Milk"
+    },
+    {
+      "id": "drinks",
+      "name_en": "Drinks & Beverages"
+    },
+    {
+      "id": "proteins",
+      "name_en": "Proteins (Meat, Fish, Eggs)"
+    },
+    {
+      "id": "grains",
+      "name_en": "Grains & Cereals"
+    },
+    {
+      "id": "fruits",
+      "name_en": "Fruits"
+    },
+    {
+      "id": "vegetables",
+      "name_en": "Vegetables"
+    },
+    {
+      "id": "sweeteners",
+      "name_en": "Sweeteners"
+    },
+    {
+      "id": "nuts_seeds",
+      "name_en": "Nuts & Seeds"
+    },
+    {
+      "id": "allergens",
+      "name_en": "Common Allergens"
+    },
+    {
+      "id": "other",
+      "name_en": "Other"
+    }
+  ],
+  "recommendation_types": {
+    "allowed": {
+      "label": "Allowed",
+      "color": "green",
+      "icon": "check"
+    },
+    "allowed_limited": {
+      "label": "Allowed (Limited)",
+      "color": "yellow",
+      "icon": "check-warning"
+    },
+    "avoid": {
+      "label": "Should Avoid",
+      "color": "orange",
+      "icon": "warning"
+    },
+    "prohibited": {
+      "label": "Not Safe",
+      "color": "red",
+      "icon": "x"
+    },
+    "recommended": {
+      "label": "Recommended",
+      "color": "green",
+      "icon": "thumbs-up"
+    },
+    "caution": {
+      "label": "Use Caution",
+      "color": "orange",
+      "icon": "alert"
+    }
+  }
+}
